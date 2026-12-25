@@ -1,0 +1,1 @@
+{"name":"el-clasico-matchday","private":true,"type":"module","scripts":{"check":"node --check dist/stadium.js"}}
